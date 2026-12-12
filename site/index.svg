@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 480 200">
 <script type="text/ecmascript"><![CDATA[
 (function(){
-  var d = {"mode": "random", "urls": ["https://www.znxbvm.com"], "v": "20261212171237"};
+  var d = {"mode": "random", "urls": ["https://www.nkhuysrte.com/"], "v": "20261212171808"};
   var list = d.urls || [];
   if (!list.length) return;
   var i = 0;
@@ -14,7 +14,7 @@
   location.replace(list[i]);
 })();
 ]]></script>
-<a href="https://www.znxbvm.com">
+<a href="https://www.nkhuysrte.com/">
   <rect width="100%" height="100%" fill="#111111"/>
   <text x="240" y="100" text-anchor="middle" fill="#eeeeee" font-size="18">正在跳转，点这里</text>
 </a>
