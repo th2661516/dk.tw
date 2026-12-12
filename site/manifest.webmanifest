@@ -2,19 +2,19 @@
 {
   "name": "bob World Etrade",
   "short_name": "bob",
-  "start_url": "/bobcapsvip888/",
-  "scope": "/bobcapsvip888/",
+  "start_url": "/dk.tw/",
+  "scope": "/dk.tw/",
   "display": "standalone",
   "background_color": "#ff5a1f",
   "theme_color": "#ff5a1f",
   "icons": [
     {
-      "src": "/bobcapsvip888/icon-192.png",
+      "src": "/dk.tw/icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/bobcapsvip888/icon-512.png",
+      "src": "/dk.tw/icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
