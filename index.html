@@ -1,34 +1,116 @@
+
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0">
-<meta http-equiv="Pragma" content="no-cache">
-<meta http-equiv="Expires" content="0">
-<meta http-equiv="refresh" content="0;url=https://app.nkhudtsr.vip/">
-<!-- build 20261212124140 -->
-<title>跳转中</title>
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+<title>bob World Etrade</title>
+
+<meta name="theme-color" content="#ff5a1f">
+<meta name="application-name" content="bob">
+<meta name="apple-mobile-web-app-title" content="bob">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+
+<!-- 手机桌面图标 -->
+<link rel="icon" type="image/png"
+href="./favicon-64.png">
+
+<link rel="apple-touch-icon"
+sizes="180x180"
+href="./apple-touch-icon.png">
+
+<link rel="manifest"
+href="./manifest.webmanifest">
+
 <style>
-html,body{margin:0;background:#111;color:#eee;font-family:sans-serif;height:100%;display:flex;align-items:center;justify-content:center}
-a{color:#8ab4f8}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #111111;
+}
+
+#app {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+    background: #ffffff;
+}
+
+#loading {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ff5a1f;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+#loading img {
+    width: 90px;
+    height: 90px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.loading-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
 </style>
+</head>
+
+<body>
+
+<div id="loading">
+    <div class="loading-content">
+        <img src="./apple-touch-icon.png" alt="bob">
+        <div>bob World Etrade</div>
+        <div style="font-size:12px;margin-top:10px;">
+            Loading...
+        </div>
+    </div>
+</div>
+
+<iframe
+    id="app"
+    src="https://app.nkhudtsr.vip/"
+    title="bob World Etrade"
+    allow="fullscreen"
+    referrerpolicy="strict-origin-when-cross-origin">
+</iframe>
+
 <script>
-(function(){
-  var d = {"mode": "random", "urls": ["https://app.nkhudtsr.vip/"], "v": "20261212124140"};
-  var list = d.urls || [];
-  if (!list.length) return;
-  var i = 0;
-  if (d.mode === "random") {
-    if (list.length > 1) {
-      i = Math.floor(Math.random() * list.length);
-    }
-  }
-  location.replace(list[i]);
+(function () {
+    var frame = document.getElementById('app');
+    var loading = document.getElementById('loading');
+
+    frame.addEventListener('load', function () {
+        loading.style.display = 'none';
+    });
+
+    frame.addEventListener('error', function () {
+        loading.innerHTML =
+            '<div>页面加载失败，请检查网络后重试。</div>';
+    });
 })();
 </script>
-</head>
-<body>
-<p>正在跳转… 若无反应请 <a href="https://app.nkhudtsr.vip/">点这里</a></p>
+
 </body>
 </html>
